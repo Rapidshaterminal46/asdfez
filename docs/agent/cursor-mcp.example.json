@@ -1,0 +1,12 @@
+{
+  "_comment": "Install the required MCP version first; see MCP_SETUP.md. Copy into a private client configuration, replace the endpoint/token placeholders, and use an absolute executable path if it is not on the client's PATH. New tools also require the matching backend update. Do not commit real tokens.",
+  "mcpServers": {
+    "quantdinger": {
+      "command": "quantdinger-mcp",
+      "env": {
+        "QUANTDINGER_BASE_URL": "http://localhost:8888",
+        "QUANTDINGER_AGENT_TOKEN": "qd_agent_REPLACE_ME"
+      }
+    }
+  }
+}

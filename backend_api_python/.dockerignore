@@ -1,0 +1,60 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.test_deps/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Database (mounted by docker-compose)
+*.db
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Data (mounted by docker-compose)
+/data/
+
+# Git
+.git/
+.gitignore
+
+# Tests
+tests/
+.pytest_cache/
+pytest_cache/
+.pytest_tmp*/
+.pytest-tmp*/
+.coverage
+.coverage.*
+htmlcov/
+coverage*.xml
+
+# Documentation
+*.md
+!README.md
+
+# Local investigation and acceptance output
+/docs/
+/reports/
+/audits/
+/design-qa*
+/screenshots/
+/test-results/

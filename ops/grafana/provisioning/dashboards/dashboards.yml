@@ -1,0 +1,12 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+apiVersion: 1
+
+providers:
+  - name: QuantDinger
+    orgId: 1
+    folder: QuantDinger
+    type: file
+    disableDeletion: true
+    updateIntervalSeconds: 30
+    options:
+      path: /var/lib/grafana/dashboards
